@@ -22,11 +22,11 @@ This portfolio is built lightweight and fast.
 - **Fonts**: 'Inter' and 'Outfit' typography via Google Fonts.
 
 ## 📂 Project Highlights Included
-1. **Neurogrid Memory Game**: A web-based collection of cognitive training games.
+1. **Wind Power Forecasting**: An ML and deep learning wind power forecasting dashboard integrating XGBoost, LSTM, and live weather data.
 2. **Epileptic Seizure Detection System**: A Machine Learning-based web app detecting seizures via EEG.
 3. **Online Scrap Portal**: A web-based platform streamlining scrap collection.
-4. **Number Guessing Game**: An interactive and sleek logic learning game.
-5. **Wind Power Forecasting**: An ML and deep learning wind power forecasting dashboard integrating XGBoost, LSTM, and live weather data.
+4. **Neurogrid Memory Game**: A web-based collection of cognitive training games.
+5. **Number Guessing Game**: An interactive and sleek logic learning game.
 
 ## 💻 Local Setup & Development
 Since this is a vanilla HTML/CSS/JS project, there is no package manager or build step required!
